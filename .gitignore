@@ -1,0 +1,39 @@
+# 原始数据（CFPS/CHARLS，体积大且有使用协议限制）
+data/raw/CFPSdata/
+data/raw/CHARLSdata/
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.dta
+data/raw/*.sav
+
+# 处理后的数据（可从代码重新生成）
+data/processed/*.csv
+
+# 模型文件
+output/*.pkl
+output/*.pickle
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.bak
+*~

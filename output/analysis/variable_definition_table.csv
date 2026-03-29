@@ -1,0 +1,28 @@
+﻿Variable,Category,Description,Type,Formula,Source
+poverty_2022,因变量,2022年返贫状态,二分类,1=人均收入<农村中位数40%,CFPS 2022
+poverty_dynamic,因变量,动态返贫状态,二分类,1=2018非贫且2022贫困,"CFPS 2018,2022"
+debt_ratio,经济因素,负债率,连续,(非住房债务+住房债务)/(人均收入+1),CFPS 2022
+asset_log,经济因素,资产对数,连续,log(总资产+1),CFPS 2022
+transfer_ratio,经济因素,转移收入占比,连续,转移性收入/(人均收入+1),CFPS 2022
+avg_education,人力资本,平均教育年限,连续,家庭成员教育年限均值,CFPS 2022
+avg_health,人力资本,自评健康均值,连续,家庭成员自评健康均值(1-5),CFPS 2022
+has_chronic,人力资本,有慢性病患者,二分类,1=家庭有慢性病患者,CFPS 2022
+medical_ratio,人力资本,医疗支出占比,连续,医疗支出/(总支出+1),CFPS 2022
+avg_age,人力资本,平均年龄,连续,家庭成员年龄均值,CFPS 2022
+pension_rate,社会支持,养老保险覆盖率,连续,有养老保险成员占比,CFPS 2022
+has_dibao,社会支持,享受低保,二分类,1=家庭有低保收入,CFPS 2022
+familysize,家庭特征,家庭规模,连续,家庭成员数,CFPS 2022
+is_minority,家庭特征,少数民族,二分类,1=非汉族,CFPS 2022
+province,家庭特征,省份代码,分类,省份编码,CFPS 2022
+income_stability,面板变量,收入稳定性,连续,1/(收入变异系数),CFPS 2018-2022
+income_growth_18_20,面板变量,收入增长率18-20,连续,(2020收入-2018收入)/2018收入,"CFPS 2018,2020"
+income_growth_20_22,面板变量,收入增长率20-22,连续,(2022收入-2020收入)/2020收入,"CFPS 2020,2022"
+income_growth_total,面板变量,总收入增长率,连续,(2022收入-2018收入)/2018收入,"CFPS 2018,2022"
+has_unemployment,外部冲击,有失业人员,二分类,1=劳动年龄人口中有employ=0,CFPS 2022
+school_age_ratio,外部冲击,学龄人口比例,连续,6-22岁人口/家庭总人口,CFPS 2022
+in_school_ratio,外部冲击,在校生比例,连续,在校学生数/家庭总人口,CFPS 2022
+has_health_shock,外部冲击,健康冲击,二分类,1=有慢性病或自评健康差,CFPS 2022
+province_gdp,省级变量,省级GDP,连续,2022年各省GDP,国家统计局
+province_rural_income,省级变量,省级农村收入,连续,2022年各省农村人均可支配收入,国家统计局
+province_income_ratio,省级变量,城乡收入比,连续,城镇收入/农村收入,国家统计局
+province_rural_dibao,省级变量,省级农村低保标准,连续,2022年各省农村低保标准,民政部

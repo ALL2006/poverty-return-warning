@@ -1,0 +1,117 @@
+{
+  "目标变量": {
+    "income": [
+      "fincome1_per",
+      "famecon",
+      "家庭人均收入"
+    ],
+    "income_stability": [
+      "需跨年计算",
+      "-",
+      "收入波动（需2018/2020数据）"
+    ],
+    "debt_ratio": [
+      "需计算: debts/income",
+      "-",
+      "负债率"
+    ],
+    "asset_value": [
+      "total_asset",
+      "famecon",
+      "家庭总资产"
+    ],
+    "transfer_income": [
+      "ftransfer_1",
+      "famecon",
+      "转移性收入"
+    ]
+  },
+  "人力资本": {
+    "labor_num": [
+      "需从famconf计算",
+      "-",
+      "劳动力数量"
+    ],
+    "avg_education": [
+      "需从person聚合",
+      "-",
+      "平均教育年限"
+    ],
+    "health_status": [
+      "待确认具体变量",
+      "person",
+      "健康状况"
+    ],
+    "chronic_disease": [
+      "待确认具体变量",
+      "person",
+      "慢性病"
+    ],
+    "medical_expense": [
+      "expense中医疗部分",
+      "famecon",
+      "医疗支出"
+    ]
+  },
+  "社会支持": {
+    "medical_insurance": [
+      "待确认",
+      "person",
+      "医保"
+    ],
+    "pension_insurance": [
+      "pension",
+      "person",
+      "养老保险"
+    ],
+    "dibao": [
+      "待确认",
+      "person/famecon",
+      "低保"
+    ],
+    "social_capital": [
+      "待确认",
+      "-",
+      "社会资本"
+    ]
+  },
+  "外部冲击": {
+    "disaster_affected": [
+      "待确认",
+      "-",
+      "灾害影响"
+    ],
+    "unemployment": [
+      "employ状态",
+      "person",
+      "失业"
+    ],
+    "education_burden": [
+      "需计算",
+      "-",
+      "教育负担"
+    ]
+  },
+  "控制变量": {
+    "province": [
+      "province",
+      "person",
+      "省份"
+    ],
+    "year": [
+      "2022",
+      "-",
+      "年份"
+    ],
+    "household_size": [
+      "待从famconf确认",
+      "-",
+      "家庭规模"
+    ],
+    "minority": [
+      "minzu相关",
+      "person",
+      "少数民族"
+    ]
+  }
+}
